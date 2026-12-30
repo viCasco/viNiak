@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-03T06:43:11.025038+00:00",
+  "updatedAt": "2026-12-30T23:00:16.001Z",
   "playlist": {
     "id": "PLjIP8G7ecrCuZ4p-fSNJBt8i9HLUetOzG",
     "title": "viNiak - Historias Cantadas",
@@ -10,7 +10,7 @@
     "itemCount": 14,
     "url": "https://www.youtube.com/playlist?list=PLjIP8G7ecrCuZ4p-fSNJBt8i9HLUetOzG"
   },
-  "total": 13,
+  "total": 16,
   "videos": [
     {
       "id": "S24Pel5gxSE",
@@ -154,6 +154,39 @@
       "url": "https://www.youtube.com/watch?v=GVWSiUcpYXI&list=PLjIP8G7ecrCuZ4p-fSNJBt8i9HLUetOzG",
       "directUrl": "https://www.youtube.com/watch?v=GVWSiUcpYXI",
       "embedUrl": "https://www.youtube-nocookie.com/embed/GVWSiUcpYXI"
+    },
+    {
+      "id": "Pklm5DaWD0c",
+      "position": 14,
+      "title": "Hijos del Destino – viNiak | ¿Condenados a elegir? | Metal en Español",
+      "description": "",
+      "publishedAt": "",
+      "thumbnail": "https://i.ytimg.com/vi/Pklm5DaWD0c/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Pklm5DaWD0c",
+      "directUrl": "https://www.youtube.com/watch?v=Pklm5DaWD0c",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Pklm5DaWD0c"
+    },
+    {
+      "id": "FBZEk1RW-g4",
+      "position": 15,
+      "title": "El Legado – viNiak | “No te lleves mis cadenas” | Metal en Español",
+      "description": "",
+      "publishedAt": "",
+      "thumbnail": "https://i.ytimg.com/vi/FBZEk1RW-g4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FBZEk1RW-g4",
+      "directUrl": "https://www.youtube.com/watch?v=FBZEk1RW-g4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/FBZEk1RW-g4"
+    },
+    {
+      "id": "YX1i4wnMew8",
+      "position": 16,
+      "title": "Déjame vivir en la tristeza – viNiak | Metal en Español",
+      "description": "",
+      "publishedAt": "",
+      "thumbnail": "https://i.ytimg.com/vi/YX1i4wnMew8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YX1i4wnMew8",
+      "directUrl": "https://www.youtube.com/watch?v=YX1i4wnMew8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/YX1i4wnMew8"
     }
   ]
 }
